@@ -1,3 +1,7 @@
+## Status
+
+Accepted on CRAN, 2026-12-08: <https://CRAN.R-project.org/package=luxR> (v0.2.0).
+
 ## Test environments
 
 * local: Linux (WSL2), R 4.6
