@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/JohnKirwan/luxR/blob/master/inst/CITATION)
+[`inst/CITATION`](https://github.com/JohnKirwan/luxR/blob/v0.2.0/inst/CITATION)
 
 Kirwan JD (2026). *luxR: Underwater Light and Aquatic Visual Ecology*. R
 package version 0.2.0, <https://github.com/JohnKirwan/luxR>.
