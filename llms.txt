@@ -9,6 +9,8 @@ units, and estimates photoreceptor excitation and visual contrast.
 
 [![CRAN
 version](https://www.r-pkg.org/badges/version/luxR)](https://CRAN.R-project.org/package=luxR)
+[![CRAN
+downloads](https://cranlogs.r-pkg.org/badges/grand-total/luxR)](https://CRAN.R-project.org/package=luxR)
 [![R CMD
 check](https://github.com/JohnKirwan/luxR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/JohnKirwan/luxR/actions)
 [![r-universe
