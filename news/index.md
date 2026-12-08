@@ -1,5 +1,7 @@
 # Changelog
 
+## luxR (development version)
+
 ## luxR 0.2.0
 
 ### Breaking changes
